@@ -9,7 +9,7 @@ a `module` resource.
 ## Card options
 
 ```yaml
-type: custom:weathermap-card
+type: custom:cimhex-card
 proxy_base: http://homeassistant.local:8099
 layer: TOTAL_PRECIPITATION__GROUND_OR_WATER_SURFACE
 height: 500

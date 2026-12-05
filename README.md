@@ -3,7 +3,7 @@
 Lovelace card for the CIMHex weather map (Météo-France AROME forecast + past rain).
 
 Install via the **marketplace** (custom repository, type *Dashboard*), or manually
-copy `weathermap-card.js` to `config/www/community/weathermap-card/` and add it as
+copy `cimhex-card.js` to `config/www/community/cimhex-card/` and add it as
 a `module` resource.
 
 ## Card options
